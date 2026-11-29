@@ -23,7 +23,7 @@ number_login_fail = (
 )
 
 # In kết quả thống kê Mốc 1
-#print(number_login_fail)
+print(number_login_fail)
 
 # Mốc 2: Phát hiện brute-force trong cửa sổ 60 giây & xác định thời điểm chạm ngưỡng
 TIME_WINDOWS = 60
